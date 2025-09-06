@@ -1,0 +1,23 @@
+# Виртуальное окружение
+venv/
+.venv/
+
+# Кэш Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Логи
+*.log
+
+# Конфиги IDE
+.vscode/
+.idea/
+
+# Тестовые покрытия
+.coverage
+.pytest_cache/
+
+# Секреты (ключи, токены и т.п.)
+.env
